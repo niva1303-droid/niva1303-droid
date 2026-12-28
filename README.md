@@ -6,7 +6,7 @@ Welcome to my GitHub profile!
 
 I am an aspiring Data Analyst with a background in Mathematics and Actuarial Science, passionate about transforming raw data into meaningful insights and supporting data-driven decision-making.
 
-I have completed my Data Analytics training at Entri Software Private Limited and gained practical experience through a Data Analyst Internship at SWYNEX Technologies.
+I have completed **AI-driven Data Analytics** training at **Entri Software Private Limited** and gained practical experience through a Data Analyst Internship at SWYNEX Technologies.
 
 ## 🔧 Technical Skills
 
